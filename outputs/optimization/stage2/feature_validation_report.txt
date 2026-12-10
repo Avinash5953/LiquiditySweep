@@ -1,0 +1,21 @@
+========================================================================
+LIQUIDITY SWEEP — STAGE 2: OPTIMIZED FEATURE VALIDATION REPORT
+Optimized Features: 23 (all stationary, OHLC-only, zero volume)
+========================================================================
+
+NIFTY 50:
+  Raw rows           : 2911
+  Warm-up removed    : 49
+  Valid rows saved   : 2862 (2015-03-13 .. 2026-09-30)
+  Chronological      : True
+  Duplicates/NaNs/Inf: 0 / 0 / 0
+
+BANK NIFTY:
+  Raw rows           : 2911
+  Warm-up removed    : 49
+  Valid rows saved   : 2862 (2015-03-13 .. 2026-09-30)
+  Chronological      : True
+  Duplicates/NaNs/Inf: 0 / 0 / 0
+
+Pairs with |r| >= 0.95 across both indices: 13 (down from 34 in Stage 1)
+========================================================================

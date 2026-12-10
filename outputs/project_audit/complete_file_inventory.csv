@@ -1,0 +1,176 @@
+file_path,extension,category,size_bytes,size_mb,is_empty,sha256_prefix,classification,reason
+.gitignore,(none),config,42,0.0,False,40c0a2ea9c07,KEEP,Git ignore configuration file.
+requirements.txt,.txt,config,324,0.0003,False,da7d2f864a6d,KEEP,Project dependency manifest.
+datasets/optimization/stage2/BANKNIFTY_optimized_features.csv,.csv,optimized_dataset,1538352,1.4671,False,b9d73fc58f54,KEEP,Optimization Stage 2 stationary feature dataset.
+datasets/optimization/stage2/NIFTY50_optimized_features.csv,.csv,optimized_dataset,1535073,1.464,False,7313e2293513,KEEP,Optimization Stage 2 stationary feature dataset.
+datasets/processed/BANKNIFTY_cleaned.csv,.csv,processed_dataset,166003,0.1583,False,5c5dd4881d40,KEEP,Stage 1-2 cleaned/engineered dataset.
+datasets/processed/BANKNIFTY_features.csv,.csv,processed_dataset,951445,0.9074,False,9e384ccf43ff,KEEP,Stage 1-2 cleaned/engineered dataset.
+datasets/processed/NIFTY50_cleaned.csv,.csv,processed_dataset,157227,0.1499,False,29a4a9c3d14c,KEEP,Stage 1-2 cleaned/engineered dataset.
+datasets/processed/NIFTY50_features.csv,.csv,processed_dataset,941581,0.898,False,4b7ab40030ef,KEEP,Stage 1-2 cleaned/engineered dataset.
+datasets/raw/BANKNIFTY/NIFTYBANK_2015.csv,.csv,raw_dataset,17903,0.0171,False,cad050a8d668,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2016.csv,.csv,raw_dataset,17831,0.017,False,66db9fc16309,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2017.csv,.csv,raw_dataset,17903,0.0171,False,b858baed73cf,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2018.csv,.csv,raw_dataset,17759,0.0169,False,7258b57c32f0,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2019.csv,.csv,raw_dataset,17687,0.0169,False,aa3b0ebb8e43,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2020.csv,.csv,raw_dataset,18191,0.0173,False,92994272f283,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2021.csv,.csv,raw_dataset,17903,0.0171,False,155141e6bac4,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2022.csv,.csv,raw_dataset,17903,0.0171,False,62b275f8d6d7,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2023.csv,.csv,raw_dataset,17759,0.0169,False,51b81eccc350,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2024.csv,.csv,raw_dataset,17636,0.0168,False,491f34fb6d48,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2025.csv,.csv,raw_dataset,17519,0.0167,False,f7c37da33d75,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/BANKNIFTY/NIFTYBANK_2026.csv,.csv,raw_dataset,13062,0.0125,False,9c1563e9206c,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2015.csv,.csv,raw_dataset,16415,0.0157,False,7eae337ade3e,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2016.csv,.csv,raw_dataset,16349,0.0156,False,2baa83afaad1,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2017.csv,.csv,raw_dataset,16711,0.0159,False,091edc8c43ef,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2018.csv,.csv,raw_dataset,17262,0.0165,False,3d94017c5737,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2019.csv,.csv,raw_dataset,17197,0.0164,False,17d841f8ff29,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2020.csv,.csv,raw_dataset,17460,0.0167,False,987cdb09d9c3,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2021.csv,.csv,raw_dataset,17407,0.0166,False,3baf444e0f22,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2022.csv,.csv,raw_dataset,17407,0.0166,False,d760bf82e661,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2023.csv,.csv,raw_dataset,17267,0.0165,False,850b9e85ff40,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2024.csv,.csv,raw_dataset,17167,0.0164,False,c82902875cbc,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2025.csv,.csv,raw_dataset,17023,0.0162,False,ce1faf932060,KEEP,Original yearly raw OHLC CSV (immutable source data).
+datasets/raw/NIFTY50/NIFTY_2026.csv,.csv,raw_dataset,12654,0.0121,False,affc5209998a,KEEP,Original yearly raw OHLC CSV (immutable source data).
+models/banknifty_rf_1d.joblib,.joblib,model_artifact,33135985,31.6009,False,40fbc4ffa45b,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_1d_metadata.json,.json,model_artifact,2200,0.0021,False,077ce9784cd3,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_21d.joblib,.joblib,model_artifact,17298385,16.497,False,55aded44ea09,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_21d_metadata.json,.json,model_artifact,2208,0.0021,False,62694228a9df,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_5d.joblib,.joblib,model_artifact,26648785,25.4143,False,7620c46c3027,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_5d_metadata.json,.json,model_artifact,2200,0.0021,False,50137d14eab6,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_1d.joblib,.joblib,model_artifact,32936785,31.411,False,ec103562cbb3,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_1d_metadata.json,.json,model_artifact,2193,0.0021,False,fd19b5196da3,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_21d.joblib,.joblib,model_artifact,18338785,17.4892,False,d20a72100702,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_21d_metadata.json,.json,model_artifact,2203,0.0021,False,f1ba9aa3ed7d,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_5d.joblib,.joblib,model_artifact,27333505,26.0673,False,d78ee2af49c9,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_5d_metadata.json,.json,model_artifact,2193,0.0021,False,b30cebd4a1f7,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/optimization/stage3/banknifty_logreg_1d_opt.joblib,.joblib,model_artifact,3226,0.0031,False,06edb484f4c4,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_1d_opt_metadata.json,.json,model_artifact,1330,0.0013,False,f9d8e594d6f9,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_21d_opt.joblib,.joblib,model_artifact,3082,0.0029,False,268b1143b144,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_21d_opt_metadata.json,.json,model_artifact,1279,0.0012,False,ef850ef4066c,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_5d_opt.joblib,.joblib,model_artifact,3082,0.0029,False,4e6d5b8278b9,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_5d_opt_metadata.json,.json,model_artifact,1278,0.0012,False,b0fa02f08756,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_1d_opt.joblib,.joblib,model_artifact,1677713,1.6,False,8b2cf4548b52,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_1d_opt_metadata.json,.json,model_artifact,1460,0.0014,False,076347cfeb60,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_21d_opt.joblib,.joblib,model_artifact,1224001,1.1673,False,58ca16beb82b,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_21d_opt_metadata.json,.json,model_artifact,1452,0.0014,False,88b88914e09a,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_5d_opt.joblib,.joblib,model_artifact,645361,0.6155,False,d21cecdefaaf,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_5d_opt_metadata.json,.json,model_artifact,1450,0.0014,False,9a398ef40028,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_1d_opt.joblib,.joblib,model_artifact,540194,0.5152,False,2d44a611e507,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_1d_opt_metadata.json,.json,model_artifact,1429,0.0014,False,3f5cfaddd5f0,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_21d_opt.joblib,.joblib,model_artifact,959638,0.9152,False,2114f3a58968,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_21d_opt_metadata.json,.json,model_artifact,1481,0.0014,False,dbabf0e027a2,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_5d_opt.joblib,.joblib,model_artifact,793522,0.7568,False,b1c1c3efb417,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_5d_opt_metadata.json,.json,model_artifact,1429,0.0014,False,366510fbf4f5,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_1d_opt.joblib,.joblib,model_artifact,3226,0.0031,False,2d1b22cb22fc,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_1d_opt_metadata.json,.json,model_artifact,1325,0.0013,False,b7ef3dcd83c4,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_21d_opt.joblib,.joblib,model_artifact,3082,0.0029,False,38800696a65b,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_21d_opt_metadata.json,.json,model_artifact,1274,0.0012,False,4811cbb4274b,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_5d_opt.joblib,.joblib,model_artifact,3226,0.0031,False,3535b9f3de3f,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_5d_opt_metadata.json,.json,model_artifact,1326,0.0013,False,b4c6601a571d,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_1d_opt.joblib,.joblib,model_artifact,1703601,1.6247,False,0ba681058524,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_1d_opt_metadata.json,.json,model_artifact,1405,0.0013,False,dd89ad79d852,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_21d_opt.joblib,.joblib,model_artifact,1233969,1.1768,False,0611ea26bca5,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_21d_opt_metadata.json,.json,model_artifact,1397,0.0013,False,666ef6665854,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_5d_opt.joblib,.joblib,model_artifact,1606641,1.5322,False,ae7f362e49c4,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_5d_opt_metadata.json,.json,model_artifact,1404,0.0013,False,103f98ada0b5,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_1d_opt.joblib,.joblib,model_artifact,540550,0.5155,False,51886e1ff297,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_1d_opt_metadata.json,.json,model_artifact,1477,0.0014,False,ed401ccd76fa,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_21d_opt.joblib,.joblib,model_artifact,820033,0.782,False,1fbd09c4633a,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_21d_opt_metadata.json,.json,model_artifact,1425,0.0014,False,91d07f909c37,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_5d_opt.joblib,.joblib,model_artifact,1507591,1.4378,False,d7a33f64b2d8,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_5d_opt_metadata.json,.json,model_artifact,1477,0.0014,False,6d1ffcb13448,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/purged/banknifty_rf_1d.joblib,.joblib,model_artifact,33226945,31.6877,False,7561fb72f272,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_1d_metadata.json,.json,model_artifact,2482,0.0024,False,fad6861c640d,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_21d.joblib,.joblib,model_artifact,17083585,16.2922,False,891161e79d85,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_21d_metadata.json,.json,model_artifact,2494,0.0024,False,26a186b67831,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_5d.joblib,.joblib,model_artifact,26538625,25.3092,False,4bbc3e97a28b,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_5d_metadata.json,.json,model_artifact,2482,0.0024,False,e8ecffae8407,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_1d.joblib,.joblib,model_artifact,32857585,31.3354,False,34356fdbd259,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_1d_metadata.json,.json,model_artifact,2476,0.0024,False,086750ecd370,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_21d.joblib,.joblib,model_artifact,18033265,17.1979,False,13a3cd0853c1,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_21d_metadata.json,.json,model_artifact,2487,0.0024,False,e75b7c014e06,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_5d.joblib,.joblib,model_artifact,27216385,25.9556,False,c3ffe6f5963d,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_5d_metadata.json,.json,model_artifact,2479,0.0024,False,462ef926986e,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/stage5/logistic_regression/banknifty_logreg_1d.joblib,.joblib,model_artifact,2634,0.0025,False,bc5501b439f5,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_1d_metadata.json,.json,model_artifact,2481,0.0024,False,186776aabfe2,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_21d.joblib,.joblib,model_artifact,2634,0.0025,False,ddf50c29f1c8,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_21d_metadata.json,.json,model_artifact,2493,0.0024,False,84c4648b4299,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_5d.joblib,.joblib,model_artifact,2634,0.0025,False,d33cd4facf08,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_5d_metadata.json,.json,model_artifact,2481,0.0024,False,080687d1f943,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_1d.joblib,.joblib,model_artifact,2634,0.0025,False,e8f48e74afa8,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_1d_metadata.json,.json,model_artifact,2475,0.0024,False,f6c93683b558,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_21d.joblib,.joblib,model_artifact,2634,0.0025,False,11b14ef94de2,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_21d_metadata.json,.json,model_artifact,2486,0.0024,False,63358f3a84ae,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_5d.joblib,.joblib,model_artifact,2634,0.0025,False,80dec08f8d61,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_5d_metadata.json,.json,model_artifact,2478,0.0024,False,8a1db153b512,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_1d.joblib,.joblib,model_artifact,962386,0.9178,False,304dbddc6602,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_1d_metadata.json,.json,model_artifact,2810,0.0027,False,077db258216e,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_21d.joblib,.joblib,model_artifact,909269,0.8671,False,bc7b02ff31cc,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_21d_metadata.json,.json,model_artifact,2822,0.0027,False,eb3488b8e036,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_5d.joblib,.joblib,model_artifact,942728,0.8991,False,abb8fffe288e,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_5d_metadata.json,.json,model_artifact,2810,0.0027,False,bda5279a07c9,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_1d.joblib,.joblib,model_artifact,950009,0.906,False,d40e6dd7bb25,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_1d_metadata.json,.json,model_artifact,2804,0.0027,False,7b0624df4a3a,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_21d.joblib,.joblib,model_artifact,909000,0.8669,False,c788f45c4227,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_21d_metadata.json,.json,model_artifact,2815,0.0027,False,82bfe5940f46,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_5d.joblib,.joblib,model_artifact,941034,0.8974,False,d92b544fa6e7,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_5d_metadata.json,.json,model_artifact,2807,0.0027,False,46000309379a,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+outputs/confusion_matrices.csv,.csv,report,868,0.0008,False,e99686f2cc90,REVIEW,Pre-audit unpurged Stage 3 report; kept only for comparison in model_comparison_old_vs_purged.csv.
+outputs/confusion_matrices_purged.csv,.csv,report,867,0.0008,False,4ea0798514ae,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/model_comparison_old_vs_purged.csv,.csv,report,1064,0.001,False,a396a095f266,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/model_evaluation.csv,.csv,report,1870,0.0018,False,2d30684b95f4,REVIEW,Pre-audit unpurged Stage 3 report; kept only for comparison in model_comparison_old_vs_purged.csv.
+outputs/model_evaluation_purged.csv,.csv,report,1860,0.0018,False,4990fdf9cf48,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage1/class_prediction_diagnostics.csv,.csv,report,5343,0.0051,False,d18db46773e9,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage1/dataset_quality_report.csv,.csv,report,285,0.0003,False,2f6f5662aab7,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage1/feature_correlation_report.csv,.csv,report,2484,0.0024,False,82def12adf17,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage1/feature_statistics.csv,.csv,report,3860,0.0037,False,9f961537b258,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage1/model_performance_diagnostics.csv,.csv,report,3383,0.0032,False,623ef037870c,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage1/root_cause_analysis.txt,.txt,report,7624,0.0073,False,2ae018ba69fa,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage1/stage1_recommendations.txt,.txt,report,3438,0.0033,False,b64a1a5049e7,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage1/target_distribution_report.csv,.csv,report,1279,0.0012,False,855cdea0d93c,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage2/feature_selection_report.csv,.csv,report,6446,0.0061,False,972a140abd29,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage2/feature_validation_report.txt,.txt,report,807,0.0008,False,f06f25e9136f,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage2/optimized_feature_correlations.csv,.csv,report,7091,0.0068,False,e01c2055f073,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage2/optimized_feature_statistics.csv,.csv,report,4906,0.0047,False,56b9bd58b31d,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage3/best_model_configurations.csv,.csv,report,6501,0.0062,False,d61c80402320,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage3/feature_configuration_comparison.csv,.csv,report,9927,0.0095,False,98be13c9ffcb,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage3/hyperparameter_search_results.csv,.csv,report,66864,0.0638,False,28b54136f67a,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage3/overfitting_analysis.csv,.csv,report,2125,0.002,False,43ccd0c292a9,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage3/stage3_summary.txt,.txt,report,4112,0.0039,False,6fa8bf293893,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage3/walk_forward_validation_results.csv,.csv,report,12477,0.0119,False,1f3e0d997554,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage4/baseline_vs_optimized_comparison.csv,.csv,report,1493,0.0014,False,7d4757dfeda3,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage4/final_test_confusion_matrices.csv,.csv,report,1320,0.0013,False,540f70f23bad,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage4/final_test_evaluation.csv,.csv,report,1903,0.0018,False,be90f371a5b2,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage4/secondary_21d_xgb_benchmark.csv,.csv,report,857,0.0008,False,6403ba84a33e,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/optimization/stage4/stage4_final_report.txt,.txt,report,2847,0.0027,False,1cb1838b2ab0,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/predictions/latest_predictions.csv,.csv,report,1168,0.0011,False,85a4e29b7d1e,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/predictions/latest_predictions.json,.json,report,3378,0.0032,False,bc507dd1e553,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/predictions/prediction_summary.txt,.txt,report,2029,0.0019,False,92589866c9bf,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/stage5/logreg_confusion_matrices.csv,.csv,report,935,0.0009,False,93f3f2ecd597,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/stage5/logreg_evaluation.csv,.csv,report,1892,0.0018,False,2200e931a997,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/stage5/three_model_comparison.csv,.csv,report,5458,0.0052,False,cac28a087dd5,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/stage5/three_model_comparison_confusion_matrices.csv,.csv,report,3290,0.0031,False,a12a615bde87,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/stage5/three_model_comparison_summary.txt,.txt,report,6293,0.006,False,5dd96d41ef2d,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/stage5/xgboost_confusion_matrices.csv,.csv,report,882,0.0008,False,f3894661eb50,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+outputs/stage5/xgboost_evaluation.csv,.csv,report,1866,0.0018,False,b008429f7e89,KEEP,"Experiment evaluation, comparison, prediction, or audit report."
+src/compare_three_models.py,.py,python_script,10934,0.0104,False,4a5729d15185,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/feature_engineering.py,.py,python_script,13418,0.0128,False,294f9b9c19c7,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/generate_predictions.py,.py,python_script,12460,0.0119,False,d8935b248c79,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/preprocess.py,.py,python_script,10132,0.0097,False,6d4c0fb23b19,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/train_logistic_regression.py,.py,python_script,9828,0.0094,False,4882d6b7e63d,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/train_models.py,.py,python_script,20070,0.0191,False,6fdc66e9057c,KEEP,Stage 3 baseline + shared constants/helpers imported by purged/stage5/optimization scripts.
+src/train_models_purged.py,.py,python_script,12834,0.0122,False,4142498375b8,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/train_xgboost.py,.py,python_script,11912,0.0114,False,918a3be2d4eb,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/__pycache__/compare_three_models.cpython-312.pyc,.pyc,cache,13297,0.0127,False,3a2a53648d61,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/__pycache__/train_logistic_regression.cpython-312.pyc,.pyc,cache,12342,0.0118,False,6e7f00e9002c,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/__pycache__/train_models.cpython-312.pyc,.pyc,cache,26298,0.0251,False,ccab2b9aaa77,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/__pycache__/train_models_purged.cpython-312.pyc,.pyc,cache,15381,0.0147,False,a51f1627e3ea,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/__pycache__/train_xgboost.cpython-312.pyc,.pyc,cache,15511,0.0148,False,fc322dfcd810,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/optimization/evaluate_final_test.py,.py,python_script,12305,0.0117,False,0d4d623662e1,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/optimization/optimize_features.py,.py,python_script,15870,0.0151,False,f71709731d76,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/optimization/optimize_models.py,.py,python_script,23581,0.0225,False,2e4fb678d640,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/optimization/validation.py,.py,python_script,5678,0.0054,False,dedd984d50cb,KEEP,Active pipeline script for Stage 1-5 or Optimization Stage 2-4.
+src/optimization/__pycache__/evaluate_final_test.cpython-312.pyc,.pyc,cache,15501,0.0148,False,c1d452716234,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/optimization/__pycache__/optimize_features.cpython-312.pyc,.pyc,cache,19178,0.0183,False,9d6e5ce4f078,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/optimization/__pycache__/optimize_models.cpython-312.pyc,.pyc,cache,22824,0.0218,False,75dfb739ccf8,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/optimization/__pycache__/validation.cpython-312.pyc,.pyc,cache,7625,0.0073,False,a0a0a281804a,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.

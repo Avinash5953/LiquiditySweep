@@ -1,0 +1,26 @@
+========================================================================
+LIQUIDITY SWEEP — GITHUB READINESS REPORT
+========================================================================
+Total files audited (excl. .venv) : 175
+Total size (excl. .venv)          : 320.28 MB
+.venv directory present           : True (MUST EXCLUDE via .gitignore)
+__pycache__ files present         : True (MUST EXCLUDE via .gitignore)
+.pytest_cache present             : False
+.ipynb_checkpoints present        : False
+.gitignore present                : True (RECOMMENDED TO CREATE)
+README.md present                 : False (RECOMMENDED TO CREATE)
+Files >= 10 MB                    : 12 (all are .joblib model binaries)
+Files mentioning local path       : 0 (metadata/reports only; 0 in Python code)
+Credentials / API keys found      : 0
+
+Recommended .gitignore entries:
+  .venv/
+  __pycache__/
+  *.py[cod]
+  .pytest_cache/
+  .ipynb_checkpoints/
+  models/*.joblib
+  models/**/*.joblib
+  .DS_Store
+  Thumbs.db
+========================================================================

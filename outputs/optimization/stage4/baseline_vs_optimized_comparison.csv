@@ -1,0 +1,7 @@
+index,horizon_sessions,opt_model_name,opt_algorithm,opt_feature_config,opt_accuracy,opt_balanced_accuracy,opt_macro_f1,stage5_same_algo_accuracy,stage5_same_algo_bal_acc,stage5_same_algo_macro_f1,diff_vs_same_algo_acc,diff_vs_same_algo_bal_acc,diff_vs_same_algo_macro_f1,stage5_best_macro_f1_algo,stage5_best_macro_f1,stage5_best_macro_f1_acc,diff_vs_stage5_best_macro_f1
+NIFTY 50,1,nifty50_rf_1d_opt,Random Forest,config_B_21,0.408377,0.403629,0.388962,0.397906,0.397161,0.391207,0.010471,0.006468,-0.002245,Random Forest,0.391207,0.397906,-0.002245
+NIFTY 50,5,nifty50_logreg_5d_opt,Logistic Regression,config_A_23,0.426573,0.430064,0.427415,0.356643,0.370164,0.345535,0.06993,0.0599,0.08188,Logistic Regression,0.345535,0.356643,0.08188
+NIFTY 50,21,nifty50_logreg_21d_opt,Logistic Regression,config_B_21,0.362039,0.367752,0.349145,0.282953,0.307306,0.251939,0.079086,0.060446,0.097206,Random Forest,0.290191,0.386643,0.058954
+BANK NIFTY,1,banknifty_rf_1d_opt,Random Forest,config_A_23,0.382199,0.385629,0.382713,0.415358,0.387807,0.378037,-0.033159,-0.002178,0.004676,XGBoost,0.392531,0.396161,-0.009818
+BANK NIFTY,5,banknifty_logreg_5d_opt,Logistic Regression,config_B_21,0.368881,0.372921,0.361602,0.36014,0.380019,0.356153,0.008741,-0.007098,0.005449,Random Forest,0.356464,0.368881,0.005138
+BANK NIFTY,21,banknifty_logreg_21d_opt,Logistic Regression,config_B_21,0.304042,0.337768,0.301746,0.309315,0.359597,0.255412,-0.005273,-0.021829,0.046334,XGBoost,0.36589,0.390158,-0.064144

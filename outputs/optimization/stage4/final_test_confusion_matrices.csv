@@ -1,0 +1,19 @@
+model_name,algorithm,index,horizon_sessions,actual_class,pred_DOWN,pred_SIDEWAYS,pred_UP
+nifty50_rf_1d_opt,Random Forest,NIFTY 50,1,DOWN,99,37,34
+nifty50_rf_1d_opt,Random Forest,NIFTY 50,1,SIDEWAYS,106,101,35
+nifty50_rf_1d_opt,Random Forest,NIFTY 50,1,UP,86,41,34
+nifty50_logreg_5d_opt,Logistic Regression,NIFTY 50,5,DOWN,88,20,75
+nifty50_logreg_5d_opt,Logistic Regression,NIFTY 50,5,SIDEWAYS,70,81,66
+nifty50_logreg_5d_opt,Logistic Regression,NIFTY 50,5,UP,62,35,75
+nifty50_logreg_21d_opt,Logistic Regression,NIFTY 50,21,DOWN,77,61,10
+nifty50_logreg_21d_opt,Logistic Regression,NIFTY 50,21,SIDEWAYS,118,94,32
+nifty50_logreg_21d_opt,Logistic Regression,NIFTY 50,21,UP,78,64,35
+banknifty_rf_1d_opt,Random Forest,BANK NIFTY,1,DOWN,66,28,73
+banknifty_rf_1d_opt,Random Forest,BANK NIFTY,1,SIDEWAYS,78,83,73
+banknifty_rf_1d_opt,Random Forest,BANK NIFTY,1,UP,72,30,70
+banknifty_logreg_5d_opt,Logistic Regression,BANK NIFTY,5,DOWN,43,37,82
+banknifty_logreg_5d_opt,Logistic Regression,BANK NIFTY,5,SIDEWAYS,62,85,100
+banknifty_logreg_5d_opt,Logistic Regression,BANK NIFTY,5,UP,48,32,83
+banknifty_logreg_21d_opt,Logistic Regression,BANK NIFTY,21,DOWN,76,16,41
+banknifty_logreg_21d_opt,Logistic Regression,BANK NIFTY,21,SIDEWAYS,139,57,35
+banknifty_logreg_21d_opt,Logistic Regression,BANK NIFTY,21,UP,135,30,40

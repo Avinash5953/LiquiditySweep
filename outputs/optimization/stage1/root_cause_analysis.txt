@@ -1,0 +1,125 @@
+================================================================================
+LIQUIDITY SWEEP — STAGE 1: ROOT CAUSE ANALYSIS
+================================================================================
+
+Target Benchmark: 55-60% all-class test accuracy
+Observed Best   : 43.06% raw accuracy (nifty50_xgb_21d, collapsed to 90.16% SIDEWAYS)
+                  41.28% balanced accuracy (banknifty_xgb_21d)
+                  0.3925 macro F1 (banknifty_xgb_1d)
+
+Below are the root causes ranked by priority, backed by observed diagnostics in
+outputs/optimization/stage1/*.csv.
+
+--------------------------------------------------------------------------------
+1. NON-STATIONARY RAW PRICE-LEVEL & POINT-SCALE FEATURES (CRITICAL)
+--------------------------------------------------------------------------------
+- Problem:
+  6 of the 15 features (sma_10, sma_20, sma_50, ema_12, ema_26, ema_50) are raw
+  index price levels, and 4 others (macd_line, macd_signal, macd_histogram, atr_14)
+  scale linearly with index price level.
+- Evidence:
+  - Between train (2015-2024) and test (2024-2026), sma_50 mean shifted +90.87%
+    on NIFTY 50 (12,786 -> 24,405) and +86.06% on BANK NIFTY (29,190 -> 54,312).
+  - macd_histogram mean shifted -3114.02% on NIFTY 50 and -1346.55% on BANK NIFTY.
+  - In 5D and 21D models, ema_50 / sma_50 / ema_26 / sma_20 are consistently among
+    the top-3 features across RF, XGBoost, and Logistic Regression.
+- Affected Models: All 18 models, especially 5D and 21D horizons.
+- Expected Impact: Tree models split on unseen upper price thresholds and collapse
+  to majority/boundary leaves (e.g., nifty50_xgb_21d predicts SIDEWAYS 90.16% of
+  the time; nifty50_rf_21d predicts SIDEWAYS 74.69%); linear models extrapolate
+  negatively (nifty50_logreg_21d predicts DOWN 62.21%; banknifty_logreg_21d 66.43%).
+- Recommended Solution: Replace raw price-level features with scale-invariant
+  relative features (e.g., Close / SMA - 1, SMA_10 / SMA_50 - 1, ATR / Close,
+  MACD / Close).
+- Leakage-Safe Testability: Yes. All transformations use only current/past prices.
+
+--------------------------------------------------------------------------------
+2. SEVERE OVERFITTING IN UNCONSTRAINED TREE MODELS (CRITICAL)
+--------------------------------------------------------------------------------
+- Problem:
+  Default Random Forest (unlimited depth, min_samples_leaf=1) and XGBoost
+  (max_depth=4, n_estimators=200, no min_child_weight/reg tuning) memorize
+  training noise and overlapping multi-day windows.
+- Evidence:
+  - All 6 Random Forest models achieve 100.00% train accuracy vs 33.57%-41.54%
+    test accuracy (train-test gap: +58.46% to +66.43%).
+  - All 6 XGBoost models achieve 77.57%-91.51% train accuracy vs 33.22%-43.06%
+    test accuracy (train-test gap: +38.48% to +52.50%).
+  - Gap worsens at 21D (XGBoost train acc 90.05%-91.51%) due to 21-day target overlap.
+- Affected Models: All 12 tree-based models (6 RF, 6 XGBoost).
+- Expected Impact: Poor out-of-sample generalization and unstable class boundaries.
+- Recommended Solution: Constrain tree complexity (max_depth 3-6, min_samples_leaf
+  20-50, max_features='sqrt' for RF; max_depth 2-3, higher reg_lambda/min_child_weight,
+  early stopping on purged chronological validation split for XGBoost).
+- Leakage-Safe Testability: Yes, via purged walk-forward / chronological validation
+  within the training period only.
+
+--------------------------------------------------------------------------------
+3. EXTREME MULTICOLLINEARITY & FEATURE REDUNDANCY (HIGH)
+--------------------------------------------------------------------------------
+- Problem:
+  Out of 15 features, 6 moving averages are nearly identical (r >= 0.994),
+  daily_return_pct and daily_log_return are r >= 0.9995, and macd_line vs
+  macd_signal are r >= 0.950.
+- Evidence:
+  - feature_correlation_report.csv shows 17 feature pairs per index with |r| >= 0.95.
+  - Linear regression weights split across collinear features, while tree models
+    repeatedly split on redundant trend proxies.
+- Affected Models: All 18 models (especially Logistic Regression).
+- Expected Impact: Unstable coefficients in Logistic Regression and diluted
+  feature-subsampling diversity in RF/XGBoost.
+- Recommended Solution: Deduplicate into orthogonal, scale-free ratios (trend
+  spreads, volatility ratio vol_10/vol_20, normalized ATR, RSI, MACD histogram %).
+- Leakage-Safe Testability: Yes.
+
+--------------------------------------------------------------------------------
+4. LIMITED PREDICTIVE SIGNAL IN PURE DAILY OHLC INDICATORS & CLASS IMBALANCE (HIGH)
+--------------------------------------------------------------------------------
+- Problem:
+  Daily index returns have low signal-to-noise ratio (near-random walk at 1D,
+  regime-driven at 21D), compounded by moderate class imbalance (SIDEWAYS is
+  35.8%-41.7% overall, DOWN is 22.7%-27.3%).
+- Evidence:
+  - Logistic Regression achieves only 38.47%-41.45% even on the training set,
+    showing linear combinations of these 15 features lack strong separation.
+  - Imbalance ratio ranges from 1.40x (BANKNIFTY 5D train) to 2.01x (NIFTY50 21D
+    train). Combined with regime shift, balanced_subsample / balanced weights
+    push models toward extreme collapse on 21D (banknifty_rf_21d UP F1 = 0.0000).
+- Affected Models: All 18 models.
+- Expected Impact: Bounds realistic achievable accuracy unless stronger stationary
+  OHLC structure features (candle body/wick ratios, distance from rolling highs/lows,
+  volatility regimes, cross-index spread/momentum) are engineered.
+- Recommended Solution: Engineer stationary price-action & structure features from
+  existing OHLC data (without volume or future data) and evaluate via purged CV.
+- Leakage-Safe Testability: Yes.
+
+--------------------------------------------------------------------------------
+5. OVERLAPPING MULTI-DAY TARGETS & TEST REGIME SHIFT (MODERATE-HIGH)
+--------------------------------------------------------------------------------
+- Problem:
+  H5 and H21 targets shift by 1 trading day per row, creating 80% and 95%
+  overlapping target windows, while the 2024-2026 test period had lower average
+  daily returns (-0.0049% log return on NIFTY50 vs +0.0426% in train) and higher
+  SIDEWAYS/DOWN share.
+- Evidence:
+  - NIFTY50 test UP share dropped from 39.30% (train) to 30.07% (test) at 5D,
+    and from 44.06% (train) to 31.11% (test) at 21D.
+- Affected Models: All 5D and 21D models.
+- Expected Impact: Models trained on 2015-2024 bull-biased drift over-predict UP
+  or collapse to SIDEWAYS/DOWN when test drift flattens.
+- Recommended Solution: Use stationary relative features + regularized models +
+  walk-forward validation inside training data to select robust hyperparameters.
+- Leakage-Safe Testability: Yes.
+
+--------------------------------------------------------------------------------
+6. TEMPORAL & DATA LEAKAGE AUDIT STATUS (PASSED FOR STAGE 3 PURGED - STAGE 5.4)
+--------------------------------------------------------------------------------
+- Audit Result:
+  - Stage 2 indicators are strictly backward-looking.
+  - Stage 3 purged models (src/train_models_purged.py), Stage 5.2 Logistic
+    Regression (src/train_logistic_regression.py), and Stage 5.3 XGBoost
+    (src/train_xgboost.py) all enforce chronological ordering, horizon purge gaps
+    (1, 5, 21), train-only scaler/sample-weight fitting, and untouched test sets.
+  - Note: Legacy src/train_models.py (unpurged) remains in src/ for historical
+    reference only; its outputs were superseded by models/purged/.
+================================================================================

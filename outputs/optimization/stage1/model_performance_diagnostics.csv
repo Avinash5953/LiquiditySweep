@@ -1,0 +1,19 @@
+algorithm,model_name,index,horizon_sessions,train_accuracy,test_accuracy,train_test_acc_gap,train_bal_accuracy,test_bal_accuracy,test_macro_f1,test_weighted_f1,gap_from_60pct,dominant_pred_class,dominant_pred_share_pct,top3_features
+Random Forest,nifty50_rf_1d,NIFTY 50,1,1.0,0.397906,0.602094,1.0,0.397161,0.391207,0.397753,-0.202094,UP,36.47,macd_histogram:0.081; daily_log_return:0.079; rsi_14:0.079
+Logistic Regression,nifty50_logreg_1d,NIFTY 50,1,0.396589,0.383944,0.012645,0.395957,0.38774,0.378876,0.386244,-0.216056,DOWN,42.58,daily_return_pct:0.270; daily_log_return:0.256; sma_20:0.162
+XGBoost,nifty50_xgb_1d,NIFTY 50,1,0.775689,0.369983,0.405706,0.779138,0.373549,0.366643,0.372047,-0.230017,DOWN,42.93,volatility_20:0.073; macd_histogram:0.072; volatility_10:0.070
+Random Forest,nifty50_rf_5d,NIFTY 50,5,1.0,0.335664,0.664336,1.0,0.352144,0.316008,0.307471,-0.264336,UP,46.33,macd_histogram:0.080; volatility_20:0.075; rsi_14:0.074
+Logistic Regression,nifty50_logreg_5d,NIFTY 50,5,0.405263,0.356643,0.04862,0.40691,0.370164,0.345535,0.340408,-0.243357,UP,47.03,ema_50:0.468; sma_20:0.394; volatility_20:0.341
+XGBoost,nifty50_xgb_5d,NIFTY 50,5,0.84693,0.332168,0.514762,0.852207,0.340364,0.313476,0.310377,-0.267832,DOWN,58.92,ema_12:0.080; ema_50:0.078; sma_20:0.077
+Random Forest,nifty50_rf_21d,NIFTY 50,21,1.0,0.386643,0.613357,1.0,0.32957,0.290191,0.324622,-0.213357,SIDEWAYS,74.69,sma_50:0.087; volatility_20:0.083; ema_50:0.081
+Logistic Regression,nifty50_logreg_21d,NIFTY 50,21,0.38916,0.282953,0.106207,0.408881,0.307306,0.251939,0.249456,-0.317047,DOWN,62.21,ema_50:0.626; sma_20:0.395; volatility_20:0.353
+XGBoost,nifty50_xgb_21d,NIFTY 50,21,0.900489,0.43058,0.469909,0.902663,0.345408,0.255102,0.305281,-0.16942,SIDEWAYS,90.16,ema_50:0.098; ema_12:0.091; sma_50:0.081
+Random Forest,banknifty_rf_1d,BANK NIFTY,1,1.0,0.415358,0.584642,1.0,0.387807,0.378037,0.395276,-0.184642,SIDEWAYS,56.72,macd_histogram:0.081; rsi_14:0.079; daily_log_return:0.078
+Logistic Regression,banknifty_logreg_1d,BANK NIFTY,1,0.39965,0.390925,0.008725,0.393594,0.365644,0.350535,0.369028,-0.209075,SIDEWAYS,53.05,ema_50:0.470; sma_50:0.409; daily_return_pct:0.318
+XGBoost,banknifty_xgb_1d,BANK NIFTY,1,0.780936,0.396161,0.384775,0.789394,0.393083,0.392531,0.400398,-0.203839,DOWN,34.55,volatility_20:0.073; ema_26:0.071; ema_12:0.071
+Random Forest,banknifty_rf_5d,BANK NIFTY,5,1.0,0.368881,0.631119,1.0,0.359682,0.356464,0.370389,-0.231119,SIDEWAYS,37.59,volatility_20:0.080; macd_histogram:0.077; macd_signal:0.077
+Logistic Regression,banknifty_logreg_5d,BANK NIFTY,5,0.414474,0.36014,0.054334,0.407608,0.380019,0.356153,0.352742,-0.23986,DOWN,54.9,ema_50:0.455; volatility_20:0.320; sma_20:0.254
+XGBoost,banknifty_xgb_5d,BANK NIFTY,5,0.842544,0.34965,0.492894,0.846491,0.351286,0.346951,0.354932,-0.25035,UP,36.71,ema_50:0.083; sma_20:0.079; ema_12:0.077
+Random Forest,banknifty_rf_21d,BANK NIFTY,21,1.0,0.356766,0.643234,1.0,0.382243,0.28798,0.283759,-0.243234,DOWN,52.55,sma_50:0.096; ema_50:0.083; sma_20:0.082
+Logistic Regression,banknifty_logreg_21d,BANK NIFTY,21,0.384718,0.309315,0.075403,0.404118,0.359597,0.255412,0.243467,-0.290685,DOWN,66.43,sma_50:0.604; ema_50:0.558; daily_return_pct:0.361
+XGBoost,banknifty_xgb_21d,BANK NIFTY,21,0.915149,0.390158,0.524991,0.9176,0.412841,0.36589,0.36778,-0.209842,DOWN,50.09,ema_26:0.099; ema_50:0.098; ema_12:0.094

@@ -1,0 +1,55 @@
+algorithm,model_name,index,horizon_sessions,actual_class,pred_DOWN,pred_SIDEWAYS,pred_UP
+Random Forest,nifty50_rf_1d,NIFTY 50,1,DOWN,51,56,63
+Random Forest,nifty50_rf_1d,NIFTY 50,1,SIDEWAYS,73,100,69
+Random Forest,nifty50_rf_1d,NIFTY 50,1,UP,34,50,77
+Logistic Regression,nifty50_logreg_1d,NIFTY 50,1,DOWN,87,33,50
+Logistic Regression,nifty50_logreg_1d,NIFTY 50,1,SIDEWAYS,80,84,78
+Logistic Regression,nifty50_logreg_1d,NIFTY 50,1,UP,77,35,49
+XGBoost,nifty50_xgb_1d,NIFTY 50,1,DOWN,78,39,53
+XGBoost,nifty50_xgb_1d,NIFTY 50,1,SIDEWAYS,102,82,58
+XGBoost,nifty50_xgb_1d,NIFTY 50,1,UP,66,43,52
+Random Forest,nifty50_rf_5d,NIFTY 50,5,DOWN,85,4,94
+Random Forest,nifty50_rf_5d,NIFTY 50,5,SIDEWAYS,103,25,89
+Random Forest,nifty50_rf_5d,NIFTY 50,5,UP,75,15,82
+Logistic Regression,nifty50_logreg_5d,NIFTY 50,5,DOWN,92,8,83
+Logistic Regression,nifty50_logreg_5d,NIFTY 50,5,SIDEWAYS,71,36,110
+Logistic Regression,nifty50_logreg_5d,NIFTY 50,5,UP,79,17,76
+XGBoost,nifty50_xgb_5d,NIFTY 50,5,DOWN,108,16,59
+XGBoost,nifty50_xgb_5d,NIFTY 50,5,SIDEWAYS,135,38,44
+XGBoost,nifty50_xgb_5d,NIFTY 50,5,UP,94,34,44
+Random Forest,nifty50_rf_21d,NIFTY 50,21,DOWN,24,112,12
+Random Forest,nifty50_rf_21d,NIFTY 50,21,SIDEWAYS,45,181,18
+Random Forest,nifty50_rf_21d,NIFTY 50,21,UP,30,132,15
+Logistic Regression,nifty50_logreg_21d,NIFTY 50,21,DOWN,91,44,13
+Logistic Regression,nifty50_logreg_21d,NIFTY 50,21,SIDEWAYS,163,57,24
+Logistic Regression,nifty50_logreg_21d,NIFTY 50,21,UP,100,64,13
+XGBoost,nifty50_xgb_21d,NIFTY 50,21,DOWN,8,131,9
+XGBoost,nifty50_xgb_21d,NIFTY 50,21,SIDEWAYS,14,230,0
+XGBoost,nifty50_xgb_21d,NIFTY 50,21,UP,18,152,7
+Random Forest,banknifty_rf_1d,BANK NIFTY,1,DOWN,53,88,26
+Random Forest,banknifty_rf_1d,BANK NIFTY,1,SIDEWAYS,58,149,27
+Random Forest,banknifty_rf_1d,BANK NIFTY,1,UP,48,88,36
+Logistic Regression,banknifty_logreg_1d,BANK NIFTY,1,DOWN,59,81,27
+Logistic Regression,banknifty_logreg_1d,BANK NIFTY,1,SIDEWAYS,59,140,35
+Logistic Regression,banknifty_logreg_1d,BANK NIFTY,1,UP,64,83,25
+XGBoost,banknifty_xgb_1d,BANK NIFTY,1,DOWN,60,52,55
+XGBoost,banknifty_xgb_1d,BANK NIFTY,1,SIDEWAYS,77,98,59
+XGBoost,banknifty_xgb_1d,BANK NIFTY,1,UP,61,42,69
+Random Forest,banknifty_rf_5d,BANK NIFTY,5,DOWN,41,49,72
+Random Forest,banknifty_rf_5d,BANK NIFTY,5,SIDEWAYS,70,104,73
+Random Forest,banknifty_rf_5d,BANK NIFTY,5,UP,35,62,66
+Logistic Regression,banknifty_logreg_5d,BANK NIFTY,5,DOWN,93,36,33
+Logistic Regression,banknifty_logreg_5d,BANK NIFTY,5,SIDEWAYS,132,61,54
+Logistic Regression,banknifty_logreg_5d,BANK NIFTY,5,UP,89,22,52
+XGBoost,banknifty_xgb_5d,BANK NIFTY,5,DOWN,56,32,74
+XGBoost,banknifty_xgb_5d,BANK NIFTY,5,SIDEWAYS,87,84,76
+XGBoost,banknifty_xgb_5d,BANK NIFTY,5,UP,47,56,60
+Random Forest,banknifty_rf_21d,BANK NIFTY,21,DOWN,84,49,0
+Random Forest,banknifty_rf_21d,BANK NIFTY,21,SIDEWAYS,112,119,0
+Random Forest,banknifty_rf_21d,BANK NIFTY,21,UP,103,102,0
+Logistic Regression,banknifty_logreg_21d,BANK NIFTY,21,DOWN,99,34,0
+Logistic Regression,banknifty_logreg_21d,BANK NIFTY,21,SIDEWAYS,153,75,3
+Logistic Regression,banknifty_logreg_21d,BANK NIFTY,21,UP,126,77,2
+XGBoost,banknifty_xgb_21d,BANK NIFTY,21,DOWN,82,37,14
+XGBoost,banknifty_xgb_21d,BANK NIFTY,21,SIDEWAYS,110,111,10
+XGBoost,banknifty_xgb_21d,BANK NIFTY,21,UP,93,83,29

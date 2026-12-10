@@ -1,0 +1,96 @@
+file_path,category,size_mb,classification,reason
+models/banknifty_rf_1d.joblib,model_artifact,31.6009,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_1d_metadata.json,model_artifact,0.0021,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_21d.joblib,model_artifact,16.497,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_21d_metadata.json,model_artifact,0.0021,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_5d.joblib,model_artifact,25.4143,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/banknifty_rf_5d_metadata.json,model_artifact,0.0021,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_1d.joblib,model_artifact,31.411,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_1d_metadata.json,model_artifact,0.0021,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_21d.joblib,model_artifact,17.4892,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_21d_metadata.json,model_artifact,0.0021,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_5d.joblib,model_artifact,26.0673,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/nifty50_rf_5d_metadata.json,model_artifact,0.0021,REMOVE CANDIDATE,Pre-audit unpurged Stage 3 baseline model (~155MB total); superseded by models/purged/ and models/optimization/stage3/.
+models/optimization/stage3/banknifty_logreg_1d_opt.joblib,model_artifact,0.0031,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_1d_opt_metadata.json,model_artifact,0.0013,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_21d_opt.joblib,model_artifact,0.0029,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_21d_opt_metadata.json,model_artifact,0.0012,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_5d_opt.joblib,model_artifact,0.0029,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_logreg_5d_opt_metadata.json,model_artifact,0.0012,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_1d_opt.joblib,model_artifact,1.6,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_1d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_21d_opt.joblib,model_artifact,1.1673,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_21d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_5d_opt.joblib,model_artifact,0.6155,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_rf_5d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_1d_opt.joblib,model_artifact,0.5152,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_1d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_21d_opt.joblib,model_artifact,0.9152,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_21d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_5d_opt.joblib,model_artifact,0.7568,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/banknifty_xgb_5d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_1d_opt.joblib,model_artifact,0.0031,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_1d_opt_metadata.json,model_artifact,0.0013,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_21d_opt.joblib,model_artifact,0.0029,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_21d_opt_metadata.json,model_artifact,0.0012,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_5d_opt.joblib,model_artifact,0.0031,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_logreg_5d_opt_metadata.json,model_artifact,0.0013,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_1d_opt.joblib,model_artifact,1.6247,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_1d_opt_metadata.json,model_artifact,0.0013,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_21d_opt.joblib,model_artifact,1.1768,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_21d_opt_metadata.json,model_artifact,0.0013,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_5d_opt.joblib,model_artifact,1.5322,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_rf_5d_opt_metadata.json,model_artifact,0.0013,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_1d_opt.joblib,model_artifact,0.5155,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_1d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_21d_opt.joblib,model_artifact,0.782,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_21d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_5d_opt.joblib,model_artifact,1.4378,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/optimization/stage3/nifty50_xgb_5d_opt_metadata.json,model_artifact,0.0014,GITHUB EXCLUDE,Optimization Stage 3 tuned model binary/metadata (large generated binary).
+models/purged/banknifty_rf_1d.joblib,model_artifact,31.6877,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_1d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_21d.joblib,model_artifact,16.2922,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_21d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_5d.joblib,model_artifact,25.3092,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/banknifty_rf_5d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_1d.joblib,model_artifact,31.3354,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_1d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_21d.joblib,model_artifact,17.1979,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_21d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_5d.joblib,model_artifact,25.9556,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/purged/nifty50_rf_5d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 3-4 approved purged Random Forest binary/metadata (>15MB .joblib files; large binary).
+models/stage5/logistic_regression/banknifty_logreg_1d.joblib,model_artifact,0.0025,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_1d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_21d.joblib,model_artifact,0.0025,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_21d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_5d.joblib,model_artifact,0.0025,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/banknifty_logreg_5d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_1d.joblib,model_artifact,0.0025,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_1d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_21d.joblib,model_artifact,0.0025,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_21d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_5d.joblib,model_artifact,0.0025,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/logistic_regression/nifty50_logreg_5d_metadata.json,model_artifact,0.0024,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_1d.joblib,model_artifact,0.9178,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_1d_metadata.json,model_artifact,0.0027,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_21d.joblib,model_artifact,0.8671,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_21d_metadata.json,model_artifact,0.0027,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_5d.joblib,model_artifact,0.8991,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/banknifty_xgb_5d_metadata.json,model_artifact,0.0027,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_1d.joblib,model_artifact,0.906,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_1d_metadata.json,model_artifact,0.0027,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_21d.joblib,model_artifact,0.8669,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_21d_metadata.json,model_artifact,0.0027,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_5d.joblib,model_artifact,0.8974,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+models/stage5/xgboost/nifty50_xgb_5d_metadata.json,model_artifact,0.0027,GITHUB EXCLUDE,Stage 5 comparison model binary/metadata (large generated binary).
+outputs/confusion_matrices.csv,report,0.0008,REVIEW,Pre-audit unpurged Stage 3 report; kept only for comparison in model_comparison_old_vs_purged.csv.
+outputs/model_evaluation.csv,report,0.0018,REVIEW,Pre-audit unpurged Stage 3 report; kept only for comparison in model_comparison_old_vs_purged.csv.
+src/__pycache__/compare_three_models.cpython-312.pyc,cache,0.0127,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/__pycache__/train_logistic_regression.cpython-312.pyc,cache,0.0118,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/__pycache__/train_models.cpython-312.pyc,cache,0.0251,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/__pycache__/train_models_purged.cpython-312.pyc,cache,0.0147,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/__pycache__/train_xgboost.cpython-312.pyc,cache,0.0148,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/optimization/__pycache__/evaluate_final_test.cpython-312.pyc,cache,0.0148,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/optimization/__pycache__/optimize_features.cpython-312.pyc,cache,0.0183,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/optimization/__pycache__/optimize_models.cpython-312.pyc,cache,0.0218,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.
+src/optimization/__pycache__/validation.cpython-312.pyc,cache,0.0073,GITHUB EXCLUDE,Python bytecode cache; regenerated automatically on import.

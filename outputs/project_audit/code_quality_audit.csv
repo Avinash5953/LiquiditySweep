@@ -1,0 +1,13 @@
+file_path,lines,functions,print_calls,unused_imports,todo_comments,hardcoded_drive_paths,personal_path_refs,classification,notes
+src/compare_three_models.py,255,3,5,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/feature_engineering.py,359,9,13,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/generate_predictions.py,311,7,6,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/preprocess.py,270,8,17,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/train_logistic_regression.py,291,3,9,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/train_models.py,550,9,14,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/train_models_purged.py,350,4,9,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/train_xgboost.py,333,3,9,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/optimization/evaluate_final_test.py,308,3,4,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/optimization/optimize_features.py,368,5,5,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/optimization/optimize_models.py,484,6,6,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."
+src/optimization/validation.py,156,3,0,None,None,None,None,KEEP,"Clean, functional pipeline script; prints are intentional CLI reporting."

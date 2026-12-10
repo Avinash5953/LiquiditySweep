@@ -1,0 +1,27 @@
+========================================================================
+LIQUIDITY SWEEP — CLEANUP & ORGANIZATION RECOMMENDATIONS
+========================================================================
+1. GITHUB EXCLUDE (Do NOT commit to GitHub):
+   - .venv/ (local virtual environment; recreate via requirements.txt)
+   - src/__pycache__/ & src/optimization/__pycache__/ (Python bytecode)
+   - models/**/*.joblib (30 model binaries totaling ~300+ MB; exclude via .gitignore
+     or track only selected models with Git LFS if needed)
+
+2. REMOVE CANDIDATE (Only after explicit user approval):
+   - models/nifty50_rf_*.joblib & models/banknifty_rf_*.joblib (6 files, ~155.7 MB)
+     Reason: Pre-audit unpurged Stage 3 models superseded by models/purged/ and
+     models/optimization/stage3/. Deleting frees ~155.7 MB; impact: cannot reload
+     unpurged baseline binaries, though metrics remain in outputs/model_evaluation.csv.
+
+3. REVIEW:
+   - outputs/model_evaluation.csv & outputs/confusion_matrices.csv
+     Reason: Pre-audit unpurged Stage 3 metrics kept for historical comparison in
+     outputs/model_comparison_old_vs_purged.csv.
+   - requirements.txt: Verify xgboost==3.4.1 is added before publishing so
+     fresh environments can run src/train_xgboost.py and src/optimization/.
+
+4. KEEP (All Core Scripts, Datasets, Metadata, and Reports):
+   - All 9 Python scripts in src/ and src/optimization/
+   - All 24 raw CSVs, 4 processed CSVs, and 2 Stage 2 optimized CSVs
+   - All JSON metadata and CSV/TXT evaluation/prediction reports
+========================================================================

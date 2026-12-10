@@ -1,0 +1,64 @@
+================================================================================
+LIQUIDITY SWEEP — STAGE 1: OPTIMIZATION RECOMMENDATIONS FOR STAGE 2
+================================================================================
+
+1. FEATURE OPTIMIZATION PLAN (LEAKAGE-SAFE, OHLC-ONLY)
+--------------------------------------------------------------------------------
+Retain (already stationary / bounded):
+  - daily_return_pct (or keep one of pct/log return; drop duplicate)
+  - rsi_14 (bounded 0-100)
+  - volatility_10, volatility_20 (already decimal return std dev)
+
+Transform (convert price-level & point-scale features to relative/stationary):
+  - sma_10, sma_20, sma_50, ema_12, ema_26, ema_50:
+      -> Replace raw levels with percentage distance from Close:
+         (Close / sma_10 - 1), (Close / sma_20 - 1), (Close / sma_50 - 1),
+         and moving-average crossover spreads: (ema_12 / ema_26 - 1), (sma_20 / sma_50 - 1).
+  - macd_line, macd_signal, macd_histogram:
+      -> Normalize by Close: macd_line / Close, macd_histogram / Close.
+  - atr_14:
+      -> Normalize by Close: atr_14 / Close (ATR%).
+
+Remove / Consolidate (redundant collinear pairs):
+  - Drop daily_log_return (r >= 0.9996 with daily_return_pct).
+  - Drop raw sma_*, ema_* levels once converted to relative spreads.
+
+Candidate New Stationary OHLC Features (for Stage 2 testing):
+  - Volatility ratio: volatility_10 / volatility_20
+  - Rolling return momentum: 5-day and 21-day backward returns
+  - Price position in rolling range: (Close - Low_20) / (High_20 - Low_20)
+  - Candle structure: (Close - Open) / (High - Low), upper/lower wick ratios
+  - Gap return: (Open - Prev_Close) / Prev_Close
+
+2. ALGORITHM-SPECIFIC OPTIMIZATION STRATEGY
+--------------------------------------------------------------------------------
+A. Logistic Regression:
+   - Use L2/L1 regularization (C grid e.g. [0.01, 0.1, 1.0] tuned ONLY via
+     purged walk-forward CV inside the training set) on stationary features.
+   - Removing raw price levels and collinear SMAs/EMAs will directly stabilize
+     linear decision boundaries.
+
+B. Random Forest:
+   - Eliminate 100% training memorization by constraining tree depth and leaf size:
+     e.g., max_depth in [4, 6, 8], min_samples_leaf in [20, 40, 60],
+     max_features="sqrt", n_estimators=300.
+   - Select parameters using purged time-series CV on training data only.
+
+C. XGBoost:
+   - Reduce overfitting (currently 78%-92% train acc):
+     max_depth in [2, 3], min_child_weight in [10, 25, 50],
+     reg_alpha / reg_lambda regularization, learning_rate=0.03,
+     and early stopping on a purged chronological validation split inside train.
+
+3. STAGE 2 PREPARATION PLAN
+--------------------------------------------------------------------------------
+1. Keep Stage 1-5 files and original datasets/models/outputs intact.
+2. Build a new Stage 2 optimization pipeline (e.g., src/optimize_features.py and
+   src/optimize_models.py) writing only to datasets/processed/stage2_opt/ (or
+   in-memory) and outputs/optimization/stage2/.
+3. Use a 3-to-5 fold purged walk-forward TimeSeriesSplit INSIDE the 80% training
+   period for feature selection and hyperparameter tuning.
+4. Evaluate the final selected models ONCE on the untouched 20% chronological
+   test set, comparing against Stage 5.4 benchmarks honestly without promising
+   55-60% accuracy.
+================================================================================

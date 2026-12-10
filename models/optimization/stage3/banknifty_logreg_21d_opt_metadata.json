@@ -1,0 +1,54 @@
+{
+  "model_name": "banknifty_logreg_21d_opt",
+  "algorithm": "Logistic Regression",
+  "index": "BANK NIFTY",
+  "horizon_sessions": 21,
+  "selected_feature_config": "config_B_21",
+  "feature_names": [
+    "daily_return_pct",
+    "return_5d",
+    "return_21d",
+    "close_sma20_ratio",
+    "close_sma50_ratio",
+    "close_ema12_ratio",
+    "close_ema50_ratio",
+    "ema12_ema26_spread",
+    "sma20_sma50_spread",
+    "rsi_14",
+    "macd_line_pct",
+    "macd_hist_pct",
+    "atr_pct",
+    "volatility_10",
+    "volatility_20",
+    "volatility_ratio",
+    "candle_body_ratio",
+    "upper_wick_ratio",
+    "lower_wick_ratio",
+    "overnight_gap_ratio",
+    "range_position_20"
+  ],
+  "best_hyperparameters": {
+    "C": 0.001,
+    "penalty": "l2"
+  },
+  "validation_metrics": {
+    "mean_val_macro_f1": 0.300437,
+    "std_val_macro_f1": 0.031,
+    "mean_val_balanced_accuracy": 0.335701,
+    "mean_val_accuracy": 0.323268,
+    "train_val_f1_gap": 0.117085
+  },
+  "train_date_range": {
+    "start": "2015-03-13",
+    "end": "2024-04-15",
+    "train_rows": 2251
+  },
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  }
+}

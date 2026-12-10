@@ -1,5 +1,17 @@
 .venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .vscode/
 .idea/
+
+# Exclude intermediate Stage 5 and non-locked Stage 3 model binaries
+models/stage5/**/*.joblib
+models/optimization/stage3/*.joblib
+
+# Include the six approved final Stage 4 locked models
+!models/optimization/stage3/nifty50_rf_1d_opt.joblib
+!models/optimization/stage3/nifty50_logreg_5d_opt.joblib
+!models/optimization/stage3/nifty50_logreg_21d_opt.joblib
+!models/optimization/stage3/banknifty_rf_1d_opt.joblib
+!models/optimization/stage3/banknifty_logreg_5d_opt.joblib
+!models/optimization/stage3/banknifty_logreg_21d_opt.joblib

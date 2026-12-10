@@ -1,0 +1,58 @@
+{
+  "model_name": "nifty50_rf_21d_opt",
+  "algorithm": "Random Forest",
+  "index": "NIFTY 50",
+  "horizon_sessions": 21,
+  "selected_feature_config": "config_B_21",
+  "feature_names": [
+    "daily_return_pct",
+    "return_5d",
+    "return_21d",
+    "close_sma20_ratio",
+    "close_sma50_ratio",
+    "close_ema12_ratio",
+    "close_ema50_ratio",
+    "ema12_ema26_spread",
+    "sma20_sma50_spread",
+    "rsi_14",
+    "macd_line_pct",
+    "macd_hist_pct",
+    "atr_pct",
+    "volatility_10",
+    "volatility_20",
+    "volatility_ratio",
+    "candle_body_ratio",
+    "upper_wick_ratio",
+    "lower_wick_ratio",
+    "overnight_gap_ratio",
+    "range_position_20"
+  ],
+  "best_hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 6,
+    "min_samples_split": 10,
+    "min_samples_leaf": 20,
+    "max_features": "sqrt",
+    "class_weight": "balanced"
+  },
+  "validation_metrics": {
+    "mean_val_macro_f1": 0.347168,
+    "std_val_macro_f1": 0.045516,
+    "mean_val_balanced_accuracy": 0.362612,
+    "mean_val_accuracy": 0.347543,
+    "train_val_f1_gap": 0.331776
+  },
+  "train_date_range": {
+    "start": "2015-03-13",
+    "end": "2024-04-15",
+    "train_rows": 2251
+  },
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  }
+}

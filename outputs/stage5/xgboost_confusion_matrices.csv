@@ -1,0 +1,19 @@
+model_name,index,horizon_sessions,actual_class,pred_DOWN,pred_SIDEWAYS,pred_UP
+nifty50_xgb_1d,NIFTY 50,1,DOWN,78,39,53
+nifty50_xgb_1d,NIFTY 50,1,SIDEWAYS,102,82,58
+nifty50_xgb_1d,NIFTY 50,1,UP,66,43,52
+nifty50_xgb_5d,NIFTY 50,5,DOWN,108,16,59
+nifty50_xgb_5d,NIFTY 50,5,SIDEWAYS,135,38,44
+nifty50_xgb_5d,NIFTY 50,5,UP,94,34,44
+nifty50_xgb_21d,NIFTY 50,21,DOWN,8,131,9
+nifty50_xgb_21d,NIFTY 50,21,SIDEWAYS,14,230,0
+nifty50_xgb_21d,NIFTY 50,21,UP,18,152,7
+banknifty_xgb_1d,BANK NIFTY,1,DOWN,60,52,55
+banknifty_xgb_1d,BANK NIFTY,1,SIDEWAYS,77,98,59
+banknifty_xgb_1d,BANK NIFTY,1,UP,61,42,69
+banknifty_xgb_5d,BANK NIFTY,5,DOWN,56,32,74
+banknifty_xgb_5d,BANK NIFTY,5,SIDEWAYS,87,84,76
+banknifty_xgb_5d,BANK NIFTY,5,UP,47,56,60
+banknifty_xgb_21d,BANK NIFTY,21,DOWN,82,37,14
+banknifty_xgb_21d,BANK NIFTY,21,SIDEWAYS,110,111,10
+banknifty_xgb_21d,BANK NIFTY,21,UP,93,83,29

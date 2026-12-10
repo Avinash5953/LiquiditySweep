@@ -1,0 +1,49 @@
+================================================================================
+LIQUIDITY SWEEP — STAGE 3: OPTIMIZATION & PURGED WALK-FORWARD VALIDATION SUMMARY
+Final 20% Test Set Status: UNTOUCHED (Never Evaluated in Stage 3)
+Primary Selection Metric : Mean Purged Walk-Forward Validation Macro F1
+================================================================================
+
+NIFTY 50 | Horizon 1D
+--------------------------------------------------------------------------------
+  Random Forest        (config_B_21): Val MacroF1=0.3795 (±0.0039), BalAcc=39.49%, Acc=39.80%, F1Gap=+0.1511
+  Logistic Regression  (config_A_23): Val MacroF1=0.3673 (±0.0172), BalAcc=38.04%, Acc=38.17%, F1Gap=+0.0543
+  XGBoost              (config_A_23): Val MacroF1=0.3779 (±0.0226), BalAcc=38.92%, Acc=39.04%, F1Gap=+0.1825
+  >> Winner: Random Forest (config_B_21) | Params: {"class_weight": "balanced_subsample", "max_depth": 8, "max_features": "sqrt", "min_samples_leaf": 50, "min_samples_split": 20, "n_estimators": 300}
+
+NIFTY 50 | Horizon 5D
+--------------------------------------------------------------------------------
+  Random Forest        (config_B_21): Val MacroF1=0.3440 (±0.0332), BalAcc=34.93%, Acc=36.37%, F1Gap=+0.2189
+  Logistic Regression  (config_A_23): Val MacroF1=0.3639 (±0.0333), BalAcc=37.91%, Acc=38.77%, F1Gap=+0.0962
+  XGBoost              (config_A_23): Val MacroF1=0.3547 (±0.0069), BalAcc=36.00%, Acc=37.13%, F1Gap=+0.3165
+  >> Winner: Logistic Regression (config_A_23) | Params: {"C": 0.1, "penalty": "l2"}
+
+NIFTY 50 | Horizon 21D
+--------------------------------------------------------------------------------
+  Random Forest        (config_B_21): Val MacroF1=0.3472 (±0.0455), BalAcc=36.26%, Acc=34.75%, F1Gap=+0.3318
+  Logistic Regression  (config_B_21): Val MacroF1=0.3000 (±0.0249), BalAcc=33.94%, Acc=30.79%, F1Gap=+0.1922
+  XGBoost              (config_B_21): Val MacroF1=0.3566 (±0.0190), BalAcc=36.65%, Acc=37.60%, F1Gap=+0.6042
+  >> Winner: XGBoost (config_B_21) | Params: {"colsample_bytree": 0.8, "learning_rate": 0.1, "max_depth": 4, "min_child_weight": 10, "n_estimators": 200, "reg_alpha": 0.0, "reg_lambda": 5, "subsample": 0.8}
+
+BANK NIFTY | Horizon 1D
+--------------------------------------------------------------------------------
+  Random Forest        (config_A_23): Val MacroF1=0.3833 (±0.0132), BalAcc=39.26%, Acc=40.09%, F1Gap=+0.1118
+  Logistic Regression  (config_A_23): Val MacroF1=0.3795 (±0.0140), BalAcc=38.89%, Acc=39.39%, F1Gap=+0.0290
+  XGBoost              (config_B_21): Val MacroF1=0.3697 (±0.0035), BalAcc=37.76%, Acc=38.11%, F1Gap=+0.1705
+  >> Winner: Random Forest (config_A_23) | Params: {"class_weight": "balanced_subsample", "max_depth": 8, "max_features": "sqrt", "min_samples_leaf": 50, "min_samples_split": 20, "n_estimators": 300}
+
+BANK NIFTY | Horizon 5D
+--------------------------------------------------------------------------------
+  Random Forest        (config_A_23): Val MacroF1=0.3380 (±0.0465), BalAcc=34.83%, Acc=35.15%, F1Gap=+0.2002
+  Logistic Regression  (config_B_21): Val MacroF1=0.3508 (±0.0215), BalAcc=35.89%, Acc=36.90%, F1Gap=+0.1070
+  XGBoost              (config_B_21): Val MacroF1=0.3245 (±0.0315), BalAcc=33.18%, Acc=33.63%, F1Gap=+0.2475
+  >> Winner: Logistic Regression (config_B_21) | Params: {"C": 1.0, "penalty": "l2"}
+
+BANK NIFTY | Horizon 21D
+--------------------------------------------------------------------------------
+  Random Forest        (config_A_23): Val MacroF1=0.2994 (±0.0526), BalAcc=31.64%, Acc=30.14%, F1Gap=+0.4254
+  Logistic Regression  (config_B_21): Val MacroF1=0.3004 (±0.0310), BalAcc=33.57%, Acc=32.33%, F1Gap=+0.1171
+  XGBoost              (config_A_23): Val MacroF1=0.3172 (±0.0497), BalAcc=32.51%, Acc=32.09%, F1Gap=+0.4499
+  >> Winner: XGBoost (config_A_23) | Params: {"colsample_bytree": 0.7, "learning_rate": 0.05, "max_depth": 3, "min_child_weight": 30, "n_estimators": 300, "reg_alpha": 1.0, "reg_lambda": 20, "subsample": 0.7}
+
+================================================================================

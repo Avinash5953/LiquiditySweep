@@ -1,0 +1,132 @@
+{
+  "model_name": "banknifty_xgb_1d",
+  "split_type": "purged_chronological",
+  "purge_info": {
+    "purge_gap": 1,
+    "purged_rows": 1,
+    "purged_start": "2024-06-07",
+    "purged_end": "2024-06-07",
+    "last_train_target_date": "2024-06-07",
+    "test_start_date": "2024-06-10"
+  },
+  "index": "BANK NIFTY",
+  "index_key": "BANKNIFTY",
+  "prediction_horizon_sessions": 1,
+  "algorithm": "XGBClassifier",
+  "xgb_parameters": {
+    "objective": "multi:softprob",
+    "num_class": 3,
+    "n_estimators": 200,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "random_state": 42,
+    "eval_metric": "mlogloss",
+    "n_jobs": 2
+  },
+  "class_encoding": {
+    "DOWN": 0,
+    "SIDEWAYS": 1,
+    "UP": 2
+  },
+  "sample_weight_mode": "balanced (from y_train only)",
+  "feature_names": [
+    "daily_return_pct",
+    "daily_log_return",
+    "sma_10",
+    "sma_20",
+    "sma_50",
+    "ema_12",
+    "ema_26",
+    "ema_50",
+    "rsi_14",
+    "macd_line",
+    "macd_signal",
+    "macd_histogram",
+    "atr_14",
+    "volatility_10",
+    "volatility_20"
+  ],
+  "target_definition": "future_return_1 = (Close.shift(-1) / Close - 1) * 100",
+  "volatility_threshold_formula": "threshold_1 = k * volatility_20 * sqrt(1) * 100",
+  "k_value": 0.5,
+  "class_order": [
+    "DOWN",
+    "SIDEWAYS",
+    "UP"
+  ],
+  "train_ratio": 0.8,
+  "train_date_range": {
+    "start": "2015-03-13",
+    "end": "2024-06-06"
+  },
+  "test_date_range": {
+    "start": "2024-06-10",
+    "end": "2026-09-29"
+  },
+  "random_seed": 42,
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  },
+  "sample_counts": {
+    "total_raw_rows": 2911,
+    "warmup_excluded": 49,
+    "future_excluded": 1,
+    "total_excluded": 50,
+    "eligible_rows": 2861,
+    "purged_rows": 1,
+    "train_rows": 2287,
+    "test_rows": 573
+  },
+  "class_distribution": {
+    "eligible": {
+      "DOWN": {
+        "count": 780,
+        "pct": 27.26
+      },
+      "SIDEWAYS": {
+        "count": 1193,
+        "pct": 41.7
+      },
+      "UP": {
+        "count": 888,
+        "pct": 31.04
+      }
+    },
+    "train": {
+      "DOWN": {
+        "count": 613,
+        "pct": 26.8
+      },
+      "SIDEWAYS": {
+        "count": 958,
+        "pct": 41.89
+      },
+      "UP": {
+        "count": 716,
+        "pct": 31.31
+      }
+    },
+    "test": {
+      "DOWN": {
+        "count": 167,
+        "pct": 29.14
+      },
+      "SIDEWAYS": {
+        "count": 234,
+        "pct": 40.84
+      },
+      "UP": {
+        "count": 172,
+        "pct": 30.02
+      }
+    }
+  }
+}
