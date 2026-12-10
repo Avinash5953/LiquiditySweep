@@ -1,0 +1,33 @@
+====================================================================
+LIQUIDITY SWEEP — STAGE 4 PREDICTION SUMMARY
+Generated At : 2026-12-10 01:24:17
+Models Used  : Approved Purged Random Forest Classifiers (models/purged/)
+Note         : Probabilities are Random Forest class-vote proportions,
+               not guaranteed real-world outcomes.
+====================================================================
+
+NIFTY 50 (Latest Market Data Date: 2026-09-30 | Close: 22620.45)
+--------------------------------------------------------------------
+  Horizon  1D | Direction: UP       | Confidence: 52.00% (Moderate confidence)
+             | Probs -> UP: 52.00%, DOWN: 27.00%, SIDEWAYS: 21.00%
+             | Model -> models/purged/nifty50_rf_1d.joblib
+  Horizon  5D | Direction: UP       | Confidence: 56.00% (Moderate confidence)
+             | Probs -> UP: 56.00%, DOWN: 17.00%, SIDEWAYS: 27.00%
+             | Model -> models/purged/nifty50_rf_5d.joblib
+  Horizon 21D | Direction: SIDEWAYS | Confidence: 51.50% (Moderate confidence)
+             | Probs -> UP: 35.00%, DOWN: 13.50%, SIDEWAYS: 51.50%
+             | Model -> models/purged/nifty50_rf_21d.joblib
+
+BANK NIFTY (Latest Market Data Date: 2026-09-30 | Close: 54633.05)
+--------------------------------------------------------------------
+  Horizon  1D | Direction: SIDEWAYS | Confidence: 42.50% (Moderate confidence)
+             | Probs -> UP: 36.50%, DOWN: 21.00%, SIDEWAYS: 42.50%
+             | Model -> models/purged/banknifty_rf_1d.joblib
+  Horizon  5D | Direction: UP       | Confidence: 53.00% (Moderate confidence)
+             | Probs -> UP: 53.00%, DOWN:  7.50%, SIDEWAYS: 39.50%
+             | Model -> models/purged/banknifty_rf_5d.joblib
+  Horizon 21D | Direction: SIDEWAYS | Confidence: 42.50% (Moderate confidence)
+             | Probs -> UP: 26.50%, DOWN: 31.00%, SIDEWAYS: 42.50%
+             | Model -> models/purged/banknifty_rf_21d.joblib
+
+====================================================================

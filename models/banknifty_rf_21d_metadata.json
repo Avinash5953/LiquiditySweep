@@ -1,0 +1,108 @@
+{
+  "model_name": "banknifty_rf_21d",
+  "index": "BANK NIFTY",
+  "index_key": "BANKNIFTY",
+  "prediction_horizon_sessions": 21,
+  "algorithm": "RandomForestClassifier",
+  "rf_parameters": {
+    "n_estimators": 200,
+    "random_state": 42,
+    "n_jobs": -1,
+    "class_weight": "balanced_subsample"
+  },
+  "feature_names": [
+    "daily_return_pct",
+    "daily_log_return",
+    "sma_10",
+    "sma_20",
+    "sma_50",
+    "ema_12",
+    "ema_26",
+    "ema_50",
+    "rsi_14",
+    "macd_line",
+    "macd_signal",
+    "macd_histogram",
+    "atr_14",
+    "volatility_10",
+    "volatility_20"
+  ],
+  "target_definition": "future_return_21 = (Close.shift(-21) / Close - 1) * 100",
+  "volatility_threshold_formula": "threshold_21 = k * volatility_20 * sqrt(21) * 100",
+  "k_value": 0.5,
+  "class_order": [
+    "DOWN",
+    "SIDEWAYS",
+    "UP"
+  ],
+  "train_ratio": 0.8,
+  "train_date_range": {
+    "start": "2015-03-13",
+    "end": "2024-05-16"
+  },
+  "test_date_range": {
+    "start": "2024-05-17",
+    "end": "2026-08-31"
+  },
+  "random_seed": 42,
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.10.0",
+    "joblib": "1.6.0"
+  },
+  "sample_counts": {
+    "total_raw_rows": 2911,
+    "warmup_excluded": 49,
+    "future_excluded": 21,
+    "total_excluded": 70,
+    "eligible_rows": 2841,
+    "train_rows": 2272,
+    "test_rows": 569
+  },
+  "class_distribution": {
+    "eligible": {
+      "DOWN": {
+        "count": 656,
+        "pct": 23.09
+      },
+      "SIDEWAYS": {
+        "count": 1046,
+        "pct": 36.82
+      },
+      "UP": {
+        "count": 1139,
+        "pct": 40.09
+      }
+    },
+    "train": {
+      "DOWN": {
+        "count": 523,
+        "pct": 23.02
+      },
+      "SIDEWAYS": {
+        "count": 815,
+        "pct": 35.87
+      },
+      "UP": {
+        "count": 934,
+        "pct": 41.11
+      }
+    },
+    "test": {
+      "DOWN": {
+        "count": 133,
+        "pct": 23.37
+      },
+      "SIDEWAYS": {
+        "count": 231,
+        "pct": 40.6
+      },
+      "UP": {
+        "count": 205,
+        "pct": 36.03
+      }
+    }
+  }
+}

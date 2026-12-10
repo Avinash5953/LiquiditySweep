@@ -1,0 +1,7 @@
+index_key,index,horizon_sessions,model_name,model_file,prediction_date,latest_market_data_date,latest_close,predicted_class,prob_UP,prob_DOWN,prob_SIDEWAYS,highest_probability,confidence_category
+NIFTY50,NIFTY 50,1,nifty50_rf_1d,models/purged/nifty50_rf_1d.joblib,2026-12-10 01:24:17,2026-09-30,22620.45,UP,0.52,0.27,0.21,0.52,Moderate confidence
+NIFTY50,NIFTY 50,5,nifty50_rf_5d,models/purged/nifty50_rf_5d.joblib,2026-12-10 01:24:17,2026-09-30,22620.45,UP,0.56,0.17,0.27,0.56,Moderate confidence
+NIFTY50,NIFTY 50,21,nifty50_rf_21d,models/purged/nifty50_rf_21d.joblib,2026-12-10 01:24:17,2026-09-30,22620.45,SIDEWAYS,0.35,0.135,0.515,0.515,Moderate confidence
+BANKNIFTY,BANK NIFTY,1,banknifty_rf_1d,models/purged/banknifty_rf_1d.joblib,2026-12-10 01:24:17,2026-09-30,54633.05,SIDEWAYS,0.365,0.21,0.425,0.425,Moderate confidence
+BANKNIFTY,BANK NIFTY,5,banknifty_rf_5d,models/purged/banknifty_rf_5d.joblib,2026-12-10 01:24:17,2026-09-30,54633.05,UP,0.53,0.075,0.395,0.53,Moderate confidence
+BANKNIFTY,BANK NIFTY,21,banknifty_rf_21d,models/purged/banknifty_rf_21d.joblib,2026-12-10 01:24:17,2026-09-30,54633.05,SIDEWAYS,0.265,0.31,0.425,0.425,Moderate confidence
